@@ -4,23 +4,23 @@ The list of test cases:
 
 1.For a specific productID the list of changedowner should be available along with the timestamp when the physical custody of the goods is changed from one owner to other.
 
-2.When the goods are transferred from farm to logistic, the owner should be changed from farmer to logistic and the timestamp should be 
- captured, changed owner list should be 'nil' at this point.
+2.When the goods are transferred from farm to logistic, the owner should be changed from farmer to logistics and the timestamp should be 
+ captured, changedowner list should be 'nil' at this point.
 
-3.When the goods are transferred from logistic to dairy, the owner should be changed from logistic to dairy and the timestamp should be 
- captured, the list of the changed owner should be available which should have the following data,
- changedowner from framer->>logistic along with the timestamp of goods transfer.
+3.When the goods are transferred from logistics to dairy, the owner should be changed from logistics to dairy and the timestamp should be 
+ captured, the list of the changedowner should be available which should have the following data,
+ changedowner from framer->>logistics along with the timestamp of goods transfer.
 
-4.When the goods are transferred from dairy to logistic, the owner should be changed from dairy to logistic and the timestamp should be 
- captured, the list of the changed owner should be available which should have the following data,
- changedowner from framer->>logistic->>dairy along with the timestamp of goods transfer.
+4.When the goods are transferred from dairy to logistics, the owner should be changed from dairy to logistics and the timestamp should be 
+ captured, the list of the changedowner should be available which should have the following data,
+ changedowner from framer->>logistics->>dairy along with the timestamp of goods transfer.
 
-5.When the goods are transferred from logistic to retailer, the owner should be changed from logistic to retailer and the timestamp should be 
- captured, the list of the changed owner should be available which should have the following data,
- changedowner from framer->>logistic->>dairy->>logistic along with the timestamp of goods transfer.
+5.When the goods are transferred from logistics to retailer, the owner should be changed from logistics to retailer and the timestamp should be 
+ captured, the list of the changedowner should be available which should have the following data,
+ changedowner from framer->>logistics->>dairy->>logistic along with the timestamp of goods transfer.
 
 6.When the goods are transferred from retailer to customer, the owner should be changed from retailer to customer and the timestamp should be 
- captured, the list of the changed owner should be available which should have the following data,
+ captured, the list of the changedowner should be available which should have the following data,
  changedowner from framer->>logistic->>dairy->>logistic->>retailer along with the timestamp of goods transfer.
 
 

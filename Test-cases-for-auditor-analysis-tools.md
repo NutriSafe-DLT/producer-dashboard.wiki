@@ -15,16 +15,26 @@ The list of test cases:
  captured, the list of the changedowner should be available which should have the following data,
  changedowner from framer->>logistics->>dairy along with the timestamp of goods transfer.
 
-5.When the goods are transferred from logistics to retailer, the owner should be changed from logistics to retailer and the timestamp should be 
- captured, the list of the changedowner should be available which should have the following data,
+5.When the goods are transferred from logistics to wholesaler, the owner should be changed from logistics to wholesaler and the timestamp should be captured, the list of the changedowner should be available which should have the following data,
  changedowner from framer->>logistics->>dairy->>logistic along with the timestamp of goods transfer.
 
-6.When the goods are transferred from retailer to customer, the owner should be changed from retailer to customer and the timestamp should be 
- captured, the list of the changedowner should be available which should have the following data,
- changedowner from framer->>logistic->>dairy->>logistic->>retailer along with the timestamp of goods transfer.
+6.When the goods are transferred from wholesaler to logistics, the owner should be changed from wholesaler to logistics and the timestamp should be captured, the list of the changedowner should be available which should have the following data,
+ changedowner from framer->>logistics->>dairy->>logistic->>wholesaler along with the timestamp of goods transfer.
+
+7.When the goods are transferred from logistics to retailer, the owner should be changed from logistics to retailer and the timestamp should be captured, the list of the changedowner should be available which should have the following data,
+ changedowner from framer->>logistics->>dairy->>logistic->>wholesaler->>logistics along with the timestamp of goods transfer.
 
 
 
+
+1.On the page there should be following fields available-Date and time range filter, ProductID text box and search button.
+
+2.ProductID should be marked mandatory (*)
+
+3.If the ProductID field is not populated and search button is clicked then a message should be displayed on the screen suggesting the 
+  ProductID is a mandatory field.
+
+4.On selecting an appropriate date and time and entering an available ProductID for which there has been goods transfer for the given time range and clicking 'search' button, the data should be populated with the correct values.
 
 
 1.'To date' cannot be smaller than 'From date'.

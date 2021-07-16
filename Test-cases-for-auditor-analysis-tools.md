@@ -2,6 +2,42 @@ The list of test cases:
 
 # Test cases <a id="#testcases"></a>
 
+1.In the menu under Auditing, 'Trace Transaction' button should be visible.
+
+2.On clicking the 'Trace Transaction' button, the user should be navigated to the correct page.
+
+3.The tile of the landing page, on clicking 'Trace Transaction' button should be 'NutriSafe Trace Transaction'
+
+4.On the 'NutriSafe Trace Transaction' page there should be following fields available for search-Date and time range filter, Product ID text box and Submit button.
+
+5.Product ID should be marked mandatory (*)
+
+6.'To date' cannot be smaller than 'From date'.
+
+7.'To date' and 'From date' cannot be a future date
+
+8.'To date' and 'From date' should be a date picker
+
+9. Default 'To date' and 'From date' should be today's date
+
+10.If the Product ID field is not populated and Submit button is clicked then a message should be displayed on the screen suggesting the 
+  Product ID is a mandatory field.
+
+11.On selecting an appropriate date and time and entering an available ProductID for which there has been goods transfer for the given time range and clicking 'Submit' button, the following data should be reflected-
+   `Type of Action-changeOwner
+    From-Name_of_an_Actor_from_whom_the_order_is_sent
+    To-Name_of_an_Actor_to_whom_the_order_is_sent
+    Quantity-The_Quanity_of_the_order
+    
+    Type of Action-inventory changed
+    From-Name_of_an_Actor_from_whom_the_order_is_sent
+    To-Name_of_an_Actor_to_whom_the_order_is_sent
+    Quantity-Total_Quantity_including_the_new_order
+
+ 
+
+
+
 1.For a specific productID the list of changedowner should be available along with the timestamp when the physical custody of the goods is changed from one owner to other.
 
 2.When the goods are transferred from farm to logistic, the owner should be changed from farmer to logistics and the timestamp should be 
@@ -29,20 +65,3 @@ The list of test cases:
 
 
 
-1.On the page there should be following fields available for search-Date and time range filter, ProductID text box and search button.
-
-2.ProductID should be marked mandatory (*)
-
-3.If the ProductID field is not populated and search button is clicked then a message should be displayed on the screen suggesting the 
-  ProductID is a mandatory field.
-
-4.On selecting an appropriate date and time and entering an available ProductID for which there has been goods transfer for the given time range and clicking 'search' button, the data should be populated with the correct values.
-
-
-1.'To date' cannot be smaller than 'From date'.
-
-2.'To date' and 'From date' cannot be a future date
-
-3.'To date' and 'From date' should be a date picker
-
-4. Default 'To date' and 'From date' should be today's date

@@ -21,9 +21,11 @@ The list of test cases:
 9. Default 'To date' and 'From date' should be today's date
 
 10.If the Product ID field is not populated and Submit button is clicked then a message should be displayed on the screen suggesting the 
-  Product ID is a mandatory field.
+   Product ID is a mandatory field.
 
-11.On selecting an appropriate date and time and entering an available ProductID for which there has been goods transfer for the given time range and clicking 'Submit' button, the following data should be reflected-
+11.On selecting an appropriate date and time and entering an available ProductID for which there has been goods transfer for the given time 
+   range and clicking 'Submit' button, the following data should be reflected-
+    
     Type of Action-changeOwner
     From-Name_of_an_Actor_from_whom_the_order_is_sent
     To-Name_of_an_Actor_to_whom_the_order_is_sent

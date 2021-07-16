@@ -24,6 +24,8 @@ The list of test cases:
 7.When the goods are transferred from logistics to retailer, the owner should be changed from logistics to retailer and the timestamp should be captured, the list of the changedowner should be available which should have the following data,
  changedowner from framer->>logistics->>dairy->>logistic->>wholesaler->>logistics along with the timestamp of goods transfer.
 
+8.
+
 
 
 

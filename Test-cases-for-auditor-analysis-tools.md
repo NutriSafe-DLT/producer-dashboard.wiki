@@ -41,7 +41,7 @@ The list of test cases:
 
 
 
-1.For a specific productID the list of changedowner should be available along with the timestamp when the physical custody of the goods is changed from one owner to other.
+1.For a specific product ID the list of changedowner should be available along with the timestamp when the physical custody of the goods is changed from one owner to other.
 
 2.When the goods are transferred from farm to logistic, the owner should be changed from farmer to logistics and the timestamp should be 
  captured, changedowner list should be 'nil' at this point.

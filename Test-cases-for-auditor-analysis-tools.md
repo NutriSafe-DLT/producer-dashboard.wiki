@@ -36,6 +36,33 @@ The list of test cases:
    To-Name_of_an_Actor_to_whom_the_order_is_sent
    Quantity-Total_Quantity_including_the_new_order
 
+
+12.Selecting date and time range where the latest transaction is from dairy to logistic and the quantity transferred is 100, the data should be reflected in the following manner-
+
+   Type of Action-changeOwner
+   From-Name_of_an_Actor_from_whom_the_order_is_sent_would be nill
+   To-Name_of_an_Actor_to_whom_the_order_is_sent_would be nill
+   Quantity-The_Quanity_of_the_order_would_be_nill
+    
+   Type of Action-inventory changed
+   From- Dairy
+   To-Logistic
+   Quantity-total_inventory+100
+
+13.Selecting date and time range where the latest transaction is from farm to logistic and the quantity transferred is 100, the data should be reflected in the following manner-
+
+   Type of Action-changeOwner
+   From-Name_of_an_Actor_from_whom_the_order_is_sent_would be nill
+   To-Name_of_an_Actor_to_whom_the_order_is_sent_would be nill
+   Quantity-The_Quanity_of_the_order_would_be_nill
+    
+   Type of Action-inventory changed
+   From- farm
+   To-Logistic
+   Quantity-total_inventory+100
+
+
+
 12.For a specific product ID the list of changedowner should be available along with the timestamp when the physical custody of the goods is changed from one owner to other.
 
 13.When the goods are transferred from farm to logistic, the owner should be changed from farmer to logistics and the timestamp should be 

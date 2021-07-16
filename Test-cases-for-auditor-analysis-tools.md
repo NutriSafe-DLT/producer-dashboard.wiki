@@ -24,7 +24,7 @@ The list of test cases:
   Product ID is a mandatory field.
 
 11.On selecting an appropriate date and time and entering an available ProductID for which there has been goods transfer for the given time range and clicking 'Submit' button, the following data should be reflected-
-   `Type of Action-changeOwner
+    Type of Action-changeOwner
     From-Name_of_an_Actor_from_whom_the_order_is_sent
     To-Name_of_an_Actor_to_whom_the_order_is_sent
     Quantity-The_Quanity_of_the_order
@@ -33,6 +33,7 @@ The list of test cases:
     From-Name_of_an_Actor_from_whom_the_order_is_sent
     To-Name_of_an_Actor_to_whom_the_order_is_sent
     Quantity-Total_Quantity_including_the_new_order
+
 
  
 

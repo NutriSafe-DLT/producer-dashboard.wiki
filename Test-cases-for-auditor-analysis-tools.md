@@ -27,7 +27,7 @@ The list of test cases:
 
 
 
-1.On the page there should be following fields available-Date and time range filter, ProductID text box and search button.
+1.On the page there should be following fields available for search-Date and time range filter, ProductID text box and search button.
 
 2.ProductID should be marked mandatory (*)
 

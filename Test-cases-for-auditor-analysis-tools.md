@@ -27,38 +27,38 @@ The list of test cases:
 11.On selecting an appropriate date and time range where the transaction reflects from Farm ->> Logistic and the quantity transferred is 100 
    for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected-
   
-   00.00.0000 00.00 Type of Action-changeOwner;
-                    From-nil;
-                    To-nil;
-                    Quantity-nil;
+   00.00.0000 00:00:00 Type of Action-changeOwner;
+                       From-nil;
+                       To-nil;
+                       Quantity-nil;
     
-   24.11.2020 11.11 Type of Action-inventory changed;
-                    Owner-Logistic;
-                    Product-Milk009'
-                    Quantity-+100;
+   24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Logistic;
+                       Product-Milk009'
+                       Quantity-+100;
 
 12.On selecting an appropriate date and time range where the transaction reflects form Farm ->> Logistic->> Dairy and the quantity transferred 
    is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected along with the timestamp-
   
-   00.00.0000 00.00 Type of Action-changeOwner;
-                    From-nil;
-                    To-nil;
-                    Quantity-nil;
+   00.00.0000 00.00:00 Type of Action-changeOwner;
+                       From-nil;
+                       To-nil;
+                       Quantity-nil;
     
-   24.11.2020 11.11 Type of Action-inventory changed;
-                    Owner-Farm;
-                    Product-Milk009;
-                    Quantity-+100;
+   24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Farm;
+                       Product-Milk009;
+                       Quantity-+100;
 
-   24.11.2020 11.52 Type of Action-changeOwner;
-                    From-Farm;
-                    To-Logistics;
-                    Quantity-100;
+   24.11.2020 11:11:25 Type of Action-changeOwner;
+                       From-Farm;
+                       To-Logistics;
+                       Quantity-100;
     
-   24.11.2020 11.52 Type of Action-inventory changed;
-                    Owner-Dairy;
-                    Product-Milk009;
-                    Quantity-+100;
+   24.11.2020 11:52:34 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity-+100;
 
 13.On selecting an appropriate date and time range where the transaction reflects form Farm ->> Logistic->> Dairy->> Logistics and the 
    quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected along 

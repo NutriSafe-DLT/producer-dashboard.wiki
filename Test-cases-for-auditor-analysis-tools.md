@@ -148,50 +148,49 @@ The list of test cases:
                     To-nil;
                     Quantity-nil;
     
-   24.11.2020 11.11 Type of Action-inventory changed;
-                    Owner-Farm;
-                    Product-Milk009;
-                    Quantity-+100;
+   24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Farm;
+                       Product-Milk009;
+                       Quantity-+100;
 
-   24.11.2020 11.52 Type of Action-changeOwner;
-                    From-Farm;
-                    To-Logistics;
-                    Quantity-100;
+   24.11.2020 11:11:25 Type of Action-changeOwner;
+                       From-Farm;
+                       To-Logistics;
+                       Quantity-100;
     
-   24.11.2020 11.52 Type of Action-inventory changed;
-                    Owner-Dairy;
-                    Product-Milk009;
-                    Quantity-+100;
+   24.11.2020 11:52:34 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity-+100;
 
-   24.11.2020 12.55 Type of Action-changeOwner;
-                    From-Logistics;
-                    To-Dairy;
-                    Quantity-100;
+   24.11.2020 11.52:34 Type of Action-changeOwner;
+                       From-Logistics;
+                       To-Dairy;
+                       Quantity-100;
     
-   24.11.2020 13.55 Type of Action-inventory changed;
-                    Owner-Dairy;
-                    Product-Milk009;
-                    Quantity-+100;
+   24.11.2020 12:55:45 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity-+100;
 
-   24.11.2020 13.55 Type of Action-changeOwner;
-                    From-Dairy;
-                    To-Logistics;
-                    Quantity-100;
+   24.11.2020 13:55:45 From-Dairy;
+                      To-Logistics;
+                      Quantity-100;
     
-   24.11.2020 13.55 Type of Action-inventory changed;
+   24.11.2020 13:55:55 Type of Action-inventory changed;
                     Owner-Logistics;
                     Product-Milk009;
                     Quantity-+100;
 
-   24.11.2020 13.55 Type of Action-changeOwner;
-                    From-Logistics;
-                    To-Wholesaler;
-                    Quantity-100;
+   24.11.2020 13:55:55 Type of Action-changeOwner;
+                       From-Logistics;
+                       To-Wholesaler;
+                       Quantity-100;
     
-   24.11.2020 14.05 Type of Action-inventory changed;
-                    Owner-Wholesaler;
-                    Product-Milk009;
-                    Quantity-+100;
+   24.11.2020 14:05:58 Type of Action-inventory changed;
+                       Owner-Wholesaler;
+                       Product-Milk009;
+                       Quantity-+100;
 
 16.Verify the date and time displayed in the output should be in DD.MM.YYYY HH:MM format
 

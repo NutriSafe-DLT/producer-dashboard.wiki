@@ -195,7 +195,7 @@ The list of test cases:
 
 16.Verify the date and time displayed in the output should be in DD.MM.YYYY HH:MM format
 
-17.Verify when the alert is set on an event, all the predecessors and successor transactions should be flagged in yellow.
+17.Verify when the alert is set on an event, all the predecessors and successor transactions should be flagged in yellow triangle.
 
 18.Verify the transaction where the alert is set is marked with an arrow.
 

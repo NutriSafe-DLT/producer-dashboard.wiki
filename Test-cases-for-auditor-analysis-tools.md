@@ -143,10 +143,10 @@ The list of test cases:
    >>Retailer and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be 
    reflected along with the timestamp-
   
-   00.00.0000 00.00 Type of Action-changeOwner;
-                    From-nil;
-                    To-nil;
-                    Quantity-nil;
+   00.00.0000 00:00:00 Type of Action-changeOwner;
+                       From-nil;
+                       To-nil;
+                       Quantity-nil;
     
    24.11.2020 11:11:25 Type of Action-inventory changed;
                        Owner-Farm;
@@ -173,14 +173,15 @@ The list of test cases:
                        Product-Milk009;
                        Quantity-+100;
 
-   24.11.2020 13:55:45 From-Dairy;
-                      To-Logistics;
-                      Quantity-100;
+   24.11.2020 13:55:45 Type of Action-changeOwner;
+                       From-Dairy;
+                       To-Logistics;
+                       Quantity-100;
     
    24.11.2020 13:55:55 Type of Action-inventory changed;
-                    Owner-Logistics;
-                    Product-Milk009;
-                    Quantity-+100;
+                       Owner-Logistics;
+                       Product-Milk009;
+                       Quantity-+100;
 
    24.11.2020 13:55:55 Type of Action-changeOwner;
                        From-Logistics;
@@ -200,10 +201,10 @@ The list of test cases:
 
 19.Verify when the alert is set on a transaction, all predecessors and successor transactions of the should be displayed with the type action changedowner and inventory change with timestamp irrespective of the date and time selection in the following manner-
 
- 00.00.0000 00.00 Type of Action-changeOwner;
-                    From-nil;
-                    To-nil;
-                    Quantity-nil;
+ 00.00.0000 00:00:00 Type of Action-changeOwner;
+                     From-nil;
+                     To-nil;
+                     Quantity-nil;
     
    24.11.2020 11:11:25 Type of Action-inventory changed;
                        Owner-Farm;
@@ -235,9 +236,9 @@ The list of test cases:
                       Quantity-100;
     
    24.11.2020 13:55:55 Type of Action-inventory changed;
-                    Owner-Logistics;
-                    Product-Milk009;
-                    Quantity-+100;
+                       Owner-Logistics;
+                       Product-Milk009;
+                       Quantity-+100;
 
    24.11.2020 13:55:55 Type of Action-changeOwner;
                        From-Logistics;

@@ -195,13 +195,13 @@ The list of test cases:
 
 16.Verify the date and time displayed in the output should be in DD.MM.YYYY HH:MM format
 
-17.Verify when the alert is set on an event, all the transactions in both the direction (transactions before and after) the alert should be flagged in yellow.
+17.Verify when the alert is set on an event, all the predecessors and successor transactions should be flagged in yellow.
 
 18.Verify the transaction where the alert is set is marked with an arrow.
 
-19.Verify when the alert is set the complete transactions on both the direction of the alert should be displayed with the type action changedowner and inventory change with timestamp irrespective of the date and time selection in the following manner-
+19.Verify when the alert is set on a transaction, all predecessors and successor transactions of the should be displayed with the type action changedowner and inventory change with timestamp irrespective of the date and time selection in the following manner-
 
-    00.00.0000 00.00 Type of Action-changeOwner
+   00.00.0000 00.00 Type of Action-changeOwner
                     From-nil
                     To-nil
                     Quantity-nil

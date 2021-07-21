@@ -37,7 +37,7 @@ The list of test cases:
    Quantity-+100
 
 12.On selecting an appropriate date and time range where the transaction reflects form Farm ->> Logistic->> Dairy and the quantity transferred 
-   is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected-
+   is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected along with the timestamp-
   
    Type of Action-changeOwner
    From-nil
@@ -60,7 +60,8 @@ The list of test cases:
    Quantity-+100
 
 13.On selecting an appropriate date and time range where the transaction reflects form Farm ->> Logistic->> Dairy->> Logistics and the 
-   quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected-
+   quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected along 
+   with the timestamp-
   
    Type of Action-changeOwner
    From-nil
@@ -94,7 +95,8 @@ The list of test cases:
 
 
 14.On selecting an appropriate date and time range where the transaction reflects form Farm ->> Logistic->> Dairy->> Logistics->> Wholesaler 
-   and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected-
+   and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected 
+   along with the timestamp-
   
    Type of Action-changeOwner
    From-nil
@@ -137,7 +139,7 @@ The list of test cases:
    Quantity-+100
 
 15.On selecting an appropriate date and time range where the transaction reflects from Farm->>Logistic->>Dairy->>Logistics->>Wholesaler->>Retailer and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be 
-   reflected along with the timestamp
+   reflected along with the timestamp-
   
    Type of Action-changeOwner
    From-nil
@@ -188,5 +190,11 @@ The list of test cases:
    From-Wholesaler
    To-Retailer
    Quantity-+100
+
+16.Verify the date and time displayed in the output should be in DD.MM.YYYY HH:MM format
+
+17.Verify when the alert is set on an event, all the transactions in both the direction (transactions before and after) the alert should be flagged in yellow.
+
+18.Verify the transaction where the alert is set is marked with an arrow. 
 
 

@@ -27,7 +27,7 @@ The list of test cases:
 11.On selecting an appropriate date and time range where the transaction reflects from Farm ->> Logistic and the quantity transferred is 100 
    for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected-
   
-   00.00.0000 00.00 Type of Action-changeOwner
+   00.00.0000 00.00 Type of Action-changeOwner;
                     From-nil
                     To-nil
                     Quantity-nil

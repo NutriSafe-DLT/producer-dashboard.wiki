@@ -13,13 +13,13 @@ The list of test cases:
 
 5.Product ID should be marked mandatory (*)
 
-6.'To date' cannot be smaller than 'From date'.
+6.'Date Time-end' cannot be smaller than 'Date Time-start'.
 
-7.'To date' and 'From date' cannot be a future date.
+7.'Date Time-start' and 'Date Time-end' cannot be a future date.
 
-8.'To date' and 'From date' should be a date picker.
+8.'Date Time-start' and 'Date Time-end' should be a date picker.
 
-9.Default 'To date' and 'From date' should be today's date and time should be current time
+9.Default 'Date Time-start' and 'Date Time-end' should be today's date and time should be current time.
 
 10.If the Product ID field is not populated and Submit button is clicked then a message should be displayed on the screen suggesting the 
    Product ID is a mandatory field.
@@ -234,8 +234,6 @@ The list of test cases:
                        Owner-Logistics;
                        Product-Milk009'
                        Quantity--100;
-
-
 
 17.Verify the data displayed should be in descending order of the date and time.
 

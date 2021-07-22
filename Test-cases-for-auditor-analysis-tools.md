@@ -165,9 +165,9 @@ The list of test cases:
                        Quantity--100;
 
 
-16.On selecting an appropriate date and time range where the transaction reflects from Farm->>Logistic->>Dairy->>Logistics->>Wholesaler- 
-   >>Retailer and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be 
-   reflected along with the timestamp-
+16.On selecting an appropriate date and time range where the transaction reflects from Farm->>Logistic->>Dairy->>Logistics->>       
+   Wholesaler->>Retailer and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following 
+   data should be reflected along with the timestamp-
   
     
    24.11.2020 14:05:58 Type of Action-inventory changed;

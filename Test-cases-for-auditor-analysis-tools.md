@@ -113,7 +113,7 @@ The list of test cases:
    and the quantity transferred is 100 for a particular ProductID  range and clicking 'Submit' button, the following data should be reflected 
    along with the timestamp-
     
-    24.11.2020 13:55:55 Type of Action-inventory changed;
+   24.11.2020 13:55:55 Type of Action-inventory changed;
                        Owner-Wholesaler;
                        Product-Milk009;
                        Quantity-+100;
@@ -127,7 +127,7 @@ The list of test cases:
                        Quantity-100;
 
 
-  24.11.2020 12:55:45 Type of Action-inventory changed;
+   24.11.2020 12:55:45 Type of Action-inventory changed;
                        Owner-Dairy;
                        Product-Milk009;
                        Quantity-+100;
@@ -141,15 +141,15 @@ The list of test cases:
                        Quantity-100;
 
 
-  24.11.2020 11:52:34 Type of Action-inventory changed;
+   24.11.2020 11:52:34 Type of Action-inventory changed;
                        Owner-Dairy;
                        Product-Milk009;
                        Quantity-+100;
-  24.11.2020 11:52:34 Type of Action-inventory changed;
+   24.11.2020 11:52:34 Type of Action-inventory changed;
                        Owner-Logistics;
                        Product-Milk009;
                        Quantity--100;
-  24.11.2020 11:11:25 Type of Action-changeOwner;
+   24.11.2020 11:11:25 Type of Action-changeOwner;
                        From-Farm;
                        To-Logistics;
                        Quantity-100;
@@ -184,25 +184,25 @@ The list of test cases:
                        Quantity-100;
     
 
-  24.11.2020 13:55:55 Type of Action-inventory changed;
+   24.11.2020 13:55:55 Type of Action-inventory changed;
                        Owner-Wholesaler;
                        Product-Milk009;
                        Quantity-+100;
-  24.11.2020 13:55:55 Type of Action-inventory changed;
+   24.11.2020 13:55:55 Type of Action-inventory changed;
                        Owner-Logistics;
                        Product-Milk009;
                        Quantity--100;
-  24.11.2020 12:55:45 Type of Action-changeOwner;
+   24.11.2020 12:55:45 Type of Action-changeOwner;
                        From-Dairy;
                        To-Logistics;
                        Quantity-100;
 
 
-  24.11.2020 12:55:45 Type of Action-inventory changed;
+   24.11.2020 12:55:45 Type of Action-inventory changed;
                        Owner-Dairy;
                        Product-Milk009;
                        Quantity-+100;
-  24.11.2020 12:55:45 Type of Action-inventory changed;
+   24.11.2020 12:55:45 Type of Action-inventory changed;
                        Owner-Logistics;
                        Product-Milk009;
                        Quantity--100;    

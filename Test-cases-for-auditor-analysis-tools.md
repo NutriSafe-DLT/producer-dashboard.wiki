@@ -237,6 +237,6 @@ The list of test cases:
 
 17.Verify the data displayed should be in descending order of the date and time.
 
-18.Verify when the date and time of the 'inventory change' in a particular transaction is not the same, it is highlighted in red.
+18.Verify when the date and time of the 'inventory change'(receiver and  giver) is not the same in a particular transaction, it is highlighted in red.
 
    

@@ -11,3 +11,9 @@ List of Test Cases-
 4.Verify the Product ID field is marked mandatory.
 
 5.If the Product ID field is not populated and Submit button is clicked then a message should be displayed on the screen suggesting the Product ID is a mandatory field.
+
+6.Verify the Product ID field is a drop down and user is also able to enter the value manually using keyboard
+
+7.Verify the Product ID has 20 newest Product IDs which are the starting point of an alert
+
+8.

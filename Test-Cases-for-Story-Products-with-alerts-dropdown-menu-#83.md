@@ -21,3 +21,5 @@ List of Test Cases-
 9.Verify user is able to type and search any for transactions with Product ID other than the newest 20 for which an alert is set.
 
 10.Verify on typing least 3 characters (irrespective of the case), a list of 20 product IDs is displayed which all begin with the typed in text and are the starting point of alert.
+
+11.Verify on typing the complete Product ID only one match should be available to select in the drop down.

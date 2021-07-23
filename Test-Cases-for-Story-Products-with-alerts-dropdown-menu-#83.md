@@ -6,7 +6,7 @@ List of Test Cases-
 
 2.On clicking the 'Trace Transaction' button, the user should be navigated to the correct page.
 
-3.The tile of the landing page, on clicking 'Trace Transaction' button should be 'NutriSafe Trace Transaction'
+3.The title of the landing page, on clicking 'Trace Transaction' button should be 'NutriSafe Trace Transaction'
 
 4.Verify the Product ID field is marked mandatory.
 

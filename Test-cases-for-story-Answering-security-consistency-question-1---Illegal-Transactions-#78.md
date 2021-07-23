@@ -239,4 +239,5 @@ The list of test cases:
 
 18.Verify when the date and time of the 'inventory change'(receiver and  giver) is not the same in a particular transaction, it is highlighted in red.
 
+19.Verify data displayed on the page should be within the date and time range selected used for search
    

@@ -25,10 +25,21 @@ The list of test cases:
 
 11.Verify the date and time displayed in the output should be in DD.MM.YYYY HH:MM format
 
-
 12.Verify when the date and time of the 'inventory change' in a particular transaction is not the same, it is highlighted in red.
 
 13.Verify the data displayed should be in descending order of the date and time.
+
+14.Verify when an alert is set on any of the transactions of a Product ID then all transactions should be marked with a yellow "!" triangle.
+
+15.Verify the starting transaction activateAlarm should be additionally marked with an arrow next to it.
+
+16.Verify only the transactions of a Product ID is displayed which has atleast one activateAlarm in one of the transaction.
+
+17.Verify when the date and time of the 'inventory change' in a particular transaction is not the same, it is highlighted in red.
+
+18.Verify the data displayed should be in descending order of the date and time.
+
+
 
 
  

@@ -14,7 +14,7 @@ List of Test Cases-
 
 6.Verify the Product ID field is a drop down and user is also able to enter the value manually using keyboard
 
-7.Verify the Product ID has 20 newest Product IDs which are the starting point of an alert
+7.Verify the Product ID has 20 newest Product IDs which are the starting point of an alert.
 
 8.Verify user is able to type any Product ID in the Product ID field.
 

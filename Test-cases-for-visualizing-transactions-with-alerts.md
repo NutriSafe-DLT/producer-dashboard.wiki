@@ -35,9 +35,11 @@ The list of test cases:
 
 16.Verify only the transactions of a Product ID is displayed which has atleast one activateAlarm in one of the transaction.
 
-17.Verify when the date and time of the 'inventory change' in a particular transaction is not the same, it is highlighted in red.
+17.Verify when the date and time of the 'inventory change'(receiver and  giver) is not the same in a particular transaction, it is highlighted in red.
 
 18.Verify the data displayed should be in descending order of the date and time.
+
+19
 
 
 

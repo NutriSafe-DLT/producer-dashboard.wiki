@@ -20,12 +20,16 @@ The list of test cases:
 
 9.Default 'Date Time-start' and 'Date Time-end' should be today's date and time should be current time.
 
-10.If the Product ID field is not populated and Submit button is clicked then a message should be displayed on the screen suggesting the Product ID is a mandatory field.
+10.If the Product ID field is not populated then the Submit should be disabled.
+
+11.Verify on populating a valid or existing Product ID in the Product Id field, Submit button is enabled.
+
+12.Verify if the Product ID is invalid or doesn't exist then the Submit button should stay disabled.
 
 
-11.Verify the date and time displayed in the output should be in DD.MM.YYYY HH:MM format
+11.Verify the date and time displayed in the output is in DD.MM.YYYY HH:MM:SS format
 
-12.Verify when the date and time of the 'inventory change' in a particular transaction is not the same, it is highlighted in red.
+12.Verify when the date and time of the 'inventory change' in a particular transaction is not the same, it is highlighted.
 
 13.Verify the data displayed should be in descending order of the date and time.
 
@@ -35,9 +39,9 @@ The list of test cases:
 
 16.Verify only the transactions of a Product ID is displayed which has atleast one activateAlarm in one of the transaction.
 
-17.Verify when the date and time of the 'inventory change'(receiver and  giver) is not the same in a particular transaction, it is highlighted in red.
+17.Verify when the date and time of the 'inventory change'(receiver and  giver) is not the same in a particular transaction, it is highlighted.
 
-18.Verify the data displayed should be in descending order of the date and time.
+18.Verify the data displayed should be in descending order of the date and time (the newest transaction should be on the top).
 
 19.On selecting an appropriate date and time range where the transaction reflects from Farm ->> Logistic and the quantity transferred is 100 for a particular ProductID and clicking 'Submit' button, the following data should be reflected-
 

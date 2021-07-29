@@ -43,6 +43,13 @@ The list of test cases:
 
 18.Verify the data displayed should be in descending order of the date and time (the newest transaction should be on the top).
 
+19.Verify when the date and time is selected in such a manner that the alert falls out of this range then only the transactions which fall in the range are displayed.
+
+20.Verify when the date and time of the transaction is selected in such a manner that the alert falls in this range then all the transactions (predecessor and successor)also should be displayed irrespective of the selected date the range.
+
+21.Verify when the alert is set and  date range is selected in such a manner that alert falls in range the following data should be displayed 
+
+
 19.On selecting an appropriate date and time range where the transaction reflects from Farm ->> Logistic and the quantity transferred is 100 for a particular ProductID and clicking 'Submit' button, the following data should be reflected-
 
 24.11.2020 11:11:25 Type of Action-inventory changed; Owner-Logistic; Product-Milk009' Quantity-+100; 24.11.2020 11:11:25 Type of Action-inventory changed; Owner-Farm; Product-Milk009' Quantity--100;

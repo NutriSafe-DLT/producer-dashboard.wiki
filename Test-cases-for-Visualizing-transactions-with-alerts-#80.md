@@ -280,7 +280,7 @@ The list of test cases:
  24.11.2020 14:59:34  Type of Action-addPredecessor
                       Product-Wholesaler;
                       Company-Logistics2;
-                      PreID-Shipment004
+                      PreID-Shipment005
                       amountDif-75
  24.11.2020 14:59:34  Type of Action-addPredecessor
                       Product-Milk009;
@@ -392,13 +392,13 @@ The list of test cases:
 24.11.2020 14:59:34  Type of Action-addPredecessor
                       Product-Retailer;
                       Company-Logistics2;
-                      PreID-Shipment004
+                      PreID-Shipment006
                       amountDif-75
 
  24.11.2020 14:59:34  Type of Action-addPredecessor
                       Product-Wholesaler;
                       Company-Logistics2;
-                      PreID-Shipment004
+                      PreID-Shipment005
                       amountDif-75
  24.11.2020 14:59:34  Type of Action-addPredecessor
                       Product-Milk009;

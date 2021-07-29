@@ -173,7 +173,7 @@ The list of test cases:
    24.11.2020 14:05:58 Type of Action-inventory changed;
                        Owner-Wholesaler;
                        Product-Milk009;
-                       Quantity-+100;
+                       Quantity--100;
    24.11.2020 14:05:58 Type of Action-inventory changed;
                        Owner-Retailer;
                        Product-Milk009;

@@ -47,7 +47,141 @@ The list of test cases:
 
 20.Verify when the date and time of the transaction is selected in such a manner that the alert falls in this range then all the transactions (predecessor and successor)also should be displayed irrespective of the selected date the range.
 
-21.Verify when the alert is set and  date range is selected in such a manner that alert falls in range the following data should be displayed 
+21.Verify when the alert is set at farm and the product has reached logistics (farm->>logistic) and the alert falls under the selected date and time range the following data should be displayed-
+
+ 24.11.2020 11:56:34 Type of Action-alert set
+                      Company-Farm;
+                      Product-Milk009;  
+                
+
+ 24.11.2020 11:56:34  Type of Action-addPredecessor
+                      Product-Milk009;
+                      Company-Farm;
+                      PreID-Shipment001
+                      amountDif-100
+
+24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Logistic;
+                       Product-Milk009'
+                       Quantity-+100;
+24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Farm;
+                       Product-Milk009'
+                       Quantity--100;
+
+
+22.Verify when the alert is set at logistics(farm->>logistic) and the product has reached dairy (farm->>logistic-->dairy) and the alert falls under the selected date and time range the following data should be displayed-
+
+  24.11.2020 11:56:34 Type of Action-alert set
+                      Company-Logistics;
+                      Product-Milk009;  
+                
+ 24.11.2020 11:56:34  Type of Action-addPredecessor
+                      Product-Milk009;
+                      Company-Logistics;
+                      PreID-Shipment002
+                      amountDif-100
+
+ 24.11.2020 11:56:34  Type of Action-addPredecessor
+                      Product-Milk009;
+                      Company-Farm;
+                      PreID-Shipment001
+                      amountDif-100
+
+24.11.2020 11:52:34 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity-+100;
+  24.11.2020 11:52:34 Type of Action-inventory changed;
+                       Owner-Logistics;
+                       Product-Milk009;
+                       Quantity--100;
+  24.11.2020 11:11:25 Type of Action-changeOwner;
+                       From-Farm;
+                       To-Logistics;
+                       Quantity-100;   
+
+
+24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Logistic;
+                       Product-Milk009'
+                       Quantity-+100;
+24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Farm;
+                       Product-Milk009'
+                       Quantity--100;
+
+23.Verify when the alert is set at Dairy(farm->>logistic->>dairy) and the product has reached logistics2 (farm->>logistic-->dairy->>logistics2) and the alert falls under the selected date and time range the following data should be displayed-
+
+ 24.11.2020 12:58:34 Type of Action-alert set
+                      Company-Dairy;
+                      Product-Milk009;  
+24.11.2020 12:58:34  Type of Action-addPredecessor
+                      Product-Milk009;
+                      Company-Dairy;
+                      PreID-Shipment003
+                      amountDif-75
+ 24.11.2020 12:58:34  Type of Action-addPredecessor
+                      Product-Milk009;
+                      Company-Logistics;
+                      PreID-Shipment002
+                      amountDif-100
+ 24.11.2020 12:56:34  Type of Action-addPredecessor
+                      Product-Milk009;
+                      Company-Farm;
+                      PreID-Shipment001
+                      amountDif-100
+
+ 24.11.2020 12:55:45 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity-+100;
+ 24.11.2020 12:55:45 Type of Action-inventory changed;
+                       Owner-Logistics;
+                       Product-Milk009;
+                       Quantity--100;    
+ 24.11.2020 11:52:34 Type of Action-changeOwner;
+                       From-Logistics;
+                       To-Dairy;
+                       Quantity-100;
+
+  24.11.2020 12:55:45 Type of Action-inventory changed;
+                       Owner-Logistics2;
+                       Product-Milk009;
+                       Quantity-+75;
+   24.11.2020 12:55:45 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity--75;    
+  24.11.2020 11:52:34 Type of Action-changeOwner;
+                       From-Dairy;
+                       To-Logistics;
+                       Quantity-75;
+
+
+ 24.11.2020 11:52:34 Type of Action-inventory changed;
+                       Owner-Dairy;
+                       Product-Milk009;
+                       Quantity-+100;
+  24.11.2020 11:52:34 Type of Action-inventory changed;
+                       Owner-Logistics;
+                       Product-Milk009;
+                       Quantity--100;
+  24.11.2020 11:11:25 Type of Action-changeOwner;
+                       From-Farm;
+                       To-Logistics;
+                       Quantity-100;   
+
+
+ 24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Logistic;
+                       Product-Milk009'
+                       Quantity-+100;
+ 24.11.2020 11:11:25 Type of Action-inventory changed;
+                       Owner-Farm;
+                       Product-Milk009'
+                       Quantity--100;
+
 
 
 19.On selecting an appropriate date and time range where the transaction reflects from Farm ->> Logistic and the quantity transferred is 100 for a particular ProductID and clicking 'Submit' button, the following data should be reflected-
